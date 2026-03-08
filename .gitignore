@@ -1,0 +1,18 @@
+# Binary
+eisapi
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Test
+coverage.out
+
+# Config (tokens contain secrets)
+tokens/
